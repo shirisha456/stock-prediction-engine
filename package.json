@@ -1,0 +1,20 @@
+{
+  "name": "stock-prediction-engine",
+  "version": "1.0.0",
+  "description": "Educational stock market prediction engine prototype",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "stocks",
+    "prediction",
+    "express",
+    "prototype"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

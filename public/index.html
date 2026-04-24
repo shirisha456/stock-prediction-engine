@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StockSense AI</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div>
+        <h1>StockSense AI</h1>
+        <p class="subheading">Stock Market Prediction Engine Prototype</p>
+      </div>
+      <button id="refreshBtn" class="primary-btn">Refresh Predictions</button>
+    </header>
+
+    <section class="disclaimer">
+      <strong>Disclaimer:</strong> This is a demo prediction engine for learning purposes only and should not be used for real investment decisions.
+    </section>
+
+    <main class="layout">
+      <section class="panel">
+        <div class="panel-top">
+          <h2>Dashboard</h2>
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Search by stock symbol (e.g., AAPL)"
+          />
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Symbol</th>
+                <th>Company</th>
+                <th>Latest Price</th>
+                <th>Predicted Next</th>
+                <th>Direction</th>
+                <th>Confidence</th>
+              </tr>
+            </thead>
+            <tbody id="stocksTableBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="panel" id="detailPanel">
+        <h2>Stock Detail</h2>
+        <p class="muted">Select a stock from the dashboard to view details.</p>
+        <div id="stockDetail"></div>
+      </section>
+
+      <section class="panel">
+        <h2>Add / Update Stock Data</h2>
+        <form id="stockForm">
+          <div class="grid">
+            <label>
+              Symbol
+              <input type="text" id="symbol" required maxlength="10" />
+            </label>
+            <label>
+              Company Name
+              <input type="text" id="companyName" required />
+            </label>
+            <label>
+              Sector
+              <input type="text" id="sector" required />
+            </label>
+            <label>
+              Date
+              <input type="date" id="date" required />
+            </label>
+            <label>
+              Closing Price
+              <input type="number" step="0.01" id="close" required />
+            </label>
+            <label>
+              Volume
+              <input type="number" id="volume" required />
+            </label>
+          </div>
+          <button type="submit" class="primary-btn">Save Stock Data</button>
+        </form>
+        <p id="formMessage" class="form-message"></p>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
